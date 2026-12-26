@@ -1,0 +1,29 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/avengers-0.91.1.jar"
+hash = "e6ee488159f8b9b0094ab26f7a2ca4a1510c99f329dfa3ee18e42430269f597e"
+
+[[files]]
+file = "mods/fabric-api-0.170.0-26.3.jar"
+hash = "b09d2387498d66f1abaf68a88ad7d26e9f59d2a3eb75e6f7c4cd25b4972ce63b"
+
+[[files]]
+file = "mods/greenlantern-1.528.0+christmas.30.edge1.jar"
+hash = "cd5ebd9d526cab5daa0e8b72ba935846915055b07cd3fab6623a273f05f939f9"
+
+[[files]]
+file = "mods/jei-26.3-fabric-31.24.0.132.jar"
+hash = "6612199c35b0b195829f36814b209a749fe55047a4329fb7b4cf121927138f12"
+
+[[files]]
+file = "mods/justiceleague-0.108.0+christmas.58.jar"
+hash = "3431876a401104fc4b9de3f1a7f752d98a148288acf95fe5df46afedaba6df9a"
+
+[[files]]
+file = "mods/mezz_config-26.3-fabric-0.7.6.jar"
+hash = "e2000edde218440568ea913cefda165cbed1c6fe6a799b2ab37f0a31b1196f6a"
+
+[[files]]
+file = "mods/theflash-0.27.0+christmas.9.jar"
+hash = "be7bb2020d05d9ca850231dc59cc462cc683e4a3ca0121482d2cb7637f706f76"
