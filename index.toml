@@ -1,0 +1,56 @@
+hash-format = "sha256"
+
+[[files]]
+file = "CREDITS.txt"
+hash = "b2c8e123b33ca61bf497660bd563d090061fb4874f92faad66c1376055855fb1"
+
+[[files]]
+file = "mods/aether-1.5.11-unofficial.26.3.2.jar"
+hash = "c68ce23141419b3e29baf11d08b07da865643352331f2d83d12a9a5f596e55c1"
+
+[[files]]
+file = "mods/avengers-0.232.0-grounded.66.jar"
+hash = "f6d26d97d54d423cf7e7e18202dce2df1a2d7c41ebad0c6bea90b2700015a82d"
+
+[[files]]
+file = "mods/biomeswevegone-5.0.0-unofficial.26.3.2.jar"
+hash = "fa902b4c0bfacf5203400fa0d2cbab897c581aa9328f52e4a0121d28b6b193d2"
+
+[[files]]
+file = "mods/chisels-and-bits.pw.toml"
+hash = "a029205c316ea5af3c23218f25566ae6b3c1bbb65a424fcf76e3ce35af08072b"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api-0.170.0-26.3.jar"
+hash = "b09d2387498d66f1abaf68a88ad7d26e9f59d2a3eb75e6f7c4cd25b4972ce63b"
+
+[[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "c6ffe098ea67efaaa370aa376ed1fefcf24f350eaa9a07c795f5693f5db6cd6c"
+metafile = true
+
+[[files]]
+file = "mods/geckolib-26.3-built-from-source.jar"
+hash = "7dcce2bbc6786a21f76fec4f33c843be4de41e7240bd0159b21465a882eeec8f"
+
+[[files]]
+file = "mods/jei-26.3-fabric-31.24.0.132.jar"
+hash = "6612199c35b0b195829f36814b209a749fe55047a4329fb7b4cf121927138f12"
+
+[[files]]
+file = "mods/macaws-furniture.pw.toml"
+hash = "188294b63e554179a07568ab380852411856633159e86aa5f2fb3e3d4b60b04f"
+metafile = true
+
+[[files]]
+file = "mods/mezz_config-26.3-fabric-0.7.6.jar"
+hash = "e2000edde218440568ea913cefda165cbed1c6fe6a799b2ab37f0a31b1196f6a"
+
+[[files]]
+file = "mods/ohthetreesyoullgrow-26.3-built-from-source.jar"
+hash = "b50a5e7e4a55b09271419b5a8e3f71cd545b0254a6411cef918e941957b968ea"
+
+[[files]]
+file = "mods/terrablender-26.3-built-from-source.jar"
+hash = "1a5fbb669ae10295573bfd3d42cb8e06a13ea2e9944698cf293660147f8210d4"

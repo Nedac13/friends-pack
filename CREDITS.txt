@@ -1,0 +1,42 @@
+WHO MADE THE MODS IN THIS PACK
+
+This pack is only for our own closed server and the friends who play on it.
+Please don't post it, its files or its link anywhere.
+
+THE AETHER, by The Aether Team
+  AlphaMode, baguchi, bconlon, Blodhgarm, Burning Cactus, Drullkus, Hugo Payn, Jaryt,
+  Katie 'Oz' Payn, quek, Raptor, reetam, RENREN, sunsette and everybody named in the
+  CREDITS.txt inside the mod's own file.
+  Art: all rights reserved. Code: LGPL-3.0.
+  Their mod: https://github.com/The-Aether-Team/The-Aether
+  Brought to Minecraft 26.3 by stevelittlefish, on CasseShimada's 26.2 version
+  (https://github.com/stevelittlefish/The-Aether-Lite), with a few changes of our own.
+  Used here with The Aether Team's permission. This version is unofficial: they didn't
+  make it and don't support it, so don't send them its bugs.
+
+OH THE BIOMES WE'VE GONE, by Potion Studios
+  Joseph T. McQuigg (JT122406), AOCAWOL, YaBoiChips, Corgi Taco. All rights reserved.
+  Their mod: https://github.com/Potion-Studios/Oh-The-Biomes-Weve-Gone
+  Used here with Potion Studios' permission. This 26.3 version is unofficial: they
+  didn't make it and don't support it, so don't send them its bugs.
+
+When an official version of either comes out for our Minecraft, we switch to it.
+
+ALSO IN THE PACK
+  Macaw's Furniture, by Sketch Macaw and Peachy Macaw. All rights reserved.
+    Each game downloads it from their own page: https://modrinth.com/mod/macaws-furniture
+  Farmer's Delight, by vectorwing (MIT), brought to Fabric by MehVahdJukaar, ChrysanthCow
+    and cassiancc ("Farmer's Delight Refabricated").
+    Each game downloads it from their own page:
+    https://modrinth.com/mod/farmers-delight-refabricated
+  Chisels & Bits, by OrionOnline and the Chisels & Bits team, after AlgorithmX2's mod (GPL-3.0).
+    Each game downloads it from their own page:
+    https://www.curseforge.com/minecraft/mc-mods/chisels-bits-for-fabric
+  GeckoLib, by the GeckoLib team (MIT): https://github.com/bernie-g/geckolib
+  TerraBlender, by Adubbz (LGPL-3.0): https://github.com/Glitchfiend/TerraBlender
+  Oh The Trees You'll Grow, by Corgi Taco and Joseph T. McQuigg (MPL 2.0):
+    https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow
+  Fabric API, by FabricMC (Apache-2.0): https://github.com/FabricMC/fabric
+  Just Enough Items, by mezz (MIT): https://github.com/mezz/JustEnoughItems
+
+Grounded is a fan mod. The heroes belong to Marvel.

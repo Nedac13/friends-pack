@@ -1,0 +1,8 @@
+name = "Chisels & Bits"
+filename = "chisels-and-bits-fabric-26.3.0.9.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10804/254/chisels-and-bits-fabric-26.3.0.9.jar"
+hash-format = "sha512"
+hash = "e868b41f7899ce6b267a8dccc8f29b40457fccd15627f36a57af2d1ef53eee3d81af8d5fa2be6410beccf3ee880f8e701e6aa88ca08edfcf3342f63d923af61a"

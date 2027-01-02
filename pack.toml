@@ -1,0 +1,13 @@
+name = "Friends Pack"
+author = "Caden"
+version = "2027-01-02 13:10"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "635e4ddf5fde3fb8adbe2e9a9accc5fc45c22673c55bd1047cf8f9714c439573"
+
+[versions]
+minecraft = "26.3"
+fabric = "0.20.1"
